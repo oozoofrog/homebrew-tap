@@ -1,11 +1,11 @@
 cask "aistats" do
-  version "0.5.0"
-  sha256 "285e3d28ad0d8ce2a7f27ac525fae0c8f51847e169d7f28aa4d1dc049150a05c"
+  version "0.5.1"
+  sha256 "c362ca8a3279a0a373f5f5857b5d8e0959a8e23a000d3e2ebd671d5e3696598d"
 
   url "https://github.com/oozoofrog/aistats/releases/download/v#{version}/AIStats-#{version}-universal.dmg"
   name "AIStats"
-  desc "macOS hardware HUD and local MCP server for AI coding agents"
-  homepage "https://oozoofrog.github.io/aistats/"
+  desc "Pure-Swift macOS hardware monitor and local MCP server for AI coding agents"
+  homepage "https://oozoofrog.dev/aistats/"
 
   depends_on macos: :sonoma
 
@@ -13,7 +13,7 @@ cask "aistats" do
   binary "#{appdir}/AIStats.app/Contents/MacOS/aistats"
 
   zap trash: [
-    "~/Library/Application Support/AIStats",
     "~/Library/Preferences/com.oozoofrog.aistats.plist",
+    "~/.aistats",
   ]
 end
