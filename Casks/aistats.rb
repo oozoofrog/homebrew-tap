@@ -7,7 +7,7 @@ cask "aistats" do
   desc "macOS hardware HUD and local MCP server for AI coding agents"
   homepage "https://oozoofrog.github.io/aistats/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "AIStats.app"
   binary "#{appdir}/AIStats.app/Contents/MacOS/aistats"
