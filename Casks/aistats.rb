@@ -1,6 +1,6 @@
 cask "aistats" do
-  version "0.8.0"
-  sha256 "4902c1a7f1fe2ea716a9337192cda31fef75f8b95944894863619b37a33e01b3"
+  version "0.8.1"
+  sha256 "544be9b73328be678c427e401ff4a1be233c2bc82bc7e4fb17538120b0249799"
 
   url "https://github.com/oozoofrog/aistats/releases/download/v#{version}/AIStats-#{version}-universal.dmg"
   name "AIStats"
