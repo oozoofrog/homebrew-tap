@@ -17,8 +17,27 @@ cask "cydeck" do
   app "Cydeck.app"
   binary "#{appdir}/Cydeck.app/Contents/MacOS/cydeck"
 
+  preflight_steps do
+    terminate_process "CydeckMenu"
+    terminate_process "AIStatsMenu"
+    remove "AIStats.app", base: :appdir, recursive: true
+    remove "Cydeck.app", base: :appdir, recursive: true
+    remove "/opt/homebrew/bin/aistats", symlink_target_contains: "AIStats.app"
+    remove "/usr/local/bin/aistats", symlink_target_contains: "AIStats.app"
+  end
+
+  uninstall quit: "com.oozoofrog.cydeck"
+
   zap trash: [
     "~/Library/Application Support/Cydeck",
     "~/Library/Preferences/com.oozoofrog.cydeck.plist",
   ]
+
+  caveats <<~EOS
+    Launch Cydeck:
+      open -a Cydeck
+
+    Register the local MCP server with your AI coding agent:
+      cydeck install claude-code   # or codex, antigravity, claude-desktop, cursor, all
+  EOS
 end
