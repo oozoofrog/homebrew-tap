@@ -4,8 +4,13 @@ cask "aistats" do
 
   url "https://github.com/oozoofrog/aistats/releases/download/v#{version}/AIStats-#{version}-universal.dmg"
   name "AIStats"
-  desc "Pure-Swift macOS hardware monitor and local MCP server for AI coding agents"
+  desc "Hardware monitor and local MCP server for AI coding agents"
   homepage "https://oozoofrog.dev/aistats/"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
 
   depends_on macos: :sonoma
 
@@ -13,7 +18,7 @@ cask "aistats" do
   binary "#{appdir}/AIStats.app/Contents/MacOS/aistats"
 
   zap trash: [
-    "~/Library/Preferences/com.oozoofrog.aistats.plist",
     "~/.aistats",
+    "~/Library/Preferences/com.oozoofrog.aistats.plist",
   ]
 end
