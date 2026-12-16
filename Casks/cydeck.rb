@@ -1,6 +1,6 @@
 cask "cydeck" do
-  version "1.7.0"
-  sha256 "23c64f0046cf0437ae82d3dcc0a4096e28f18ac9c9945b24d563444782f4dfdb"
+  version "1.8.0"
+  sha256 "5e999a3f49c75bd4a5bd2825be2cc170548e103245520aa7504ddb0371ff4e9c"
 
   url "https://github.com/oozoofrog/cydeck/releases/download/v#{version}/Cydeck-#{version}-universal.dmg"
   name "Cydeck"
@@ -12,6 +12,7 @@ cask "cydeck" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Cydeck.app"
