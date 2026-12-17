@@ -1,6 +1,6 @@
 cask "cydeck" do
-  version "1.11.0"
-  sha256 "0fdc4a62fe33bfedce0a7cba0788c9713b64bba3af2a731894d9fb375782bc0a"
+  version "1.12.0"
+  sha256 "9bdc3ae3e4b481d1d0d64e9273358aef59bce23c924ff11aead705a55785086f"
 
   url "https://github.com/oozoofrog/cydeck/releases/download/v#{version}/Cydeck-#{version}-universal.dmg"
   name "Cydeck"
