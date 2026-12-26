@@ -1,6 +1,6 @@
 cask "cydeck" do
-  version "1.19.1"
-  sha256 "c89d9f8a73c43b86bd0b67a351d8983306fcb7ad0497fd5721f943f9532a66d7"
+  version "1.20.0"
+  sha256 "780c5c1aeaa57df0558dc5b99f164aeabc7d24654eaba11d36b4209887c70785"
 
   url "https://github.com/oozoofrog/cydeck/releases/download/v#{version}/Cydeck-#{version}-universal.dmg"
   name "Cydeck"
@@ -13,7 +13,7 @@ cask "cydeck" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "Cydeck.app"
   binary "#{appdir}/Cydeck.app/Contents/MacOS/cydeck"
